@@ -1,0 +1,6 @@
+{
+  "name": "EduBlooming Visionaries",
+  "description": "Student Success Intelligence Platform: A Real-Time, Whole-Child Growth Ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
